@@ -41,8 +41,7 @@ body {
 /* === Левая колонка — пергамент === */
 .sidebar-left {
   grid-area: sidebar;
-  background: #79ADA0 url('https://lh3.googleusercontent.com/pw/AP1GczNmmWGw_g2AbjjM92Dn2uM6D3vmRZH5MBxWQ6zxI2J7DPpVKG2W_-oQ8jh8NJR3ri8XCZvBqCU8WgpQny4YboE0DBf3IMMXcBVNAd1fiDa8I-dYa-wMcaB9SVCHGF5Zt-0r3S6yo31RbsMPOcqHpi8k=w1396-h875-s-no-gm?authuser=0')
-    center/cover fixed no-repeat;
+  background: none;
   padding: 20px;
   display: flex;
   flex-direction: column;
@@ -81,8 +80,7 @@ body {
 /* === Основной контент === */
 .content {
   grid-area: content;
-  background: #79ADA0 url('https://lh3.googleusercontent.com/pw/AP1GczNmmWGw_g2AbjjM92Dn2uM6D3vmRZH5MBxWQ6zxI2J7DPpVKG2W_-oQ8jh8NJR3ri8XCZvBqCU8WgpQny4YboE0DBf3IMMXcBVNAd1fiDa8I-dYa-wMcaB9SVCHGF5Zt-0r3S6yo31RbsMPOcqHpi8k=w1396-h875-s-no-gm?authuser=0')
-    center/cover fixed no-repeat;
+  background: none;
   padding: 20px;
   overflow: auto;
 }
@@ -97,8 +95,7 @@ body {
 .footer-bar {
   grid-area: footer;
   padding: 20px 26px;
-  background: #79ADA0 url('https://lh3.googleusercontent.com/pw/AP1GczNmmWGw_g2AbjjM92Dn2uM6D3vmRZH5MBxWQ6zxI2J7DPpVKG2W_-oQ8jh8NJR3ri8XCZvBqCU8WgpQny4YboE0DBf3IMMXcBVNAd1fiDa8I-dYa-wMcaB9SVCHGF5Zt-0r3S6yo31RbsMPOcqHpi8k=w1396-h875-s-no-gm?authuser=0')
-    center/cover fixed no-repeat;
+  background: none;
   color: #fff;
   font-family: 'Playfair Display', serif;
   font-style: italic;
@@ -742,8 +739,7 @@ body {
 /* Мобилка: один непрерывный фон на .layout (фикс "разрыва" fixed) */
 @media (max-width: 768px) {
   .layout {
-    background: #79ADA0 url('https://lh3.googleusercontent.com/pw/AP1GczNmmWGw_g2AbjjM92Dn2uM6D3vmRZH5MBxWQ6zxI2J7DPpVKG2W_-oQ8jh8NJR3ri8XCZvBqCU8WgpQny4YboE0DBf3IMMXcBVNAd1fiDa8I-dYa-wMcaB9SVCHGF5Zt-0r3S6yo31RbsMPOcqHpi8k=w1396-h875-s-no-gm?authuser=0')
-      center top / cover fixed no-repeat;
+  background: none;
   }
   .sidebar-left,
   .content,
@@ -936,4 +932,11 @@ input, textarea, select, button {
   }
   .submit-btn                   { padding: 7px 12px; font-size: 0.9em; }
   .form-note                    { margin-top: 4px; font-size: 0.72em; }
+}
+
+
+/* === Единый фон всей страницы (как на статьях) === */
+body {
+  background: #79ADA0 url('https://lh3.googleusercontent.com/pw/AP1GczNmmWGw_g2AbjjM92Dn2uM6D3vmRZH5MBxWQ6zxI2J7DPpVKG2W_-oQ8jh8NJR3ri8XCZvBqCU8WgpQny4YboE0DBf3IMMXcBVNAd1fiDa8I-dYa-wMcaB9SVCHGF5Zt-0r3S6yo31RbsMPOcqHpi8k=w1396-h875-s-no-gm?authuser=0')
+    center/cover no-repeat;
 }

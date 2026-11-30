@@ -716,12 +716,13 @@ input, textarea, select, button {
 /* .footer-bar — Playfair Display, свой weight 300, не трогаем */
 
 /* === Единый фон всей страницы (как на статьях) ===
-   Картинка живёт на .layout, колонки прозрачны —
-   никаких зумированных кусков в сайдбаре/контенте/подвале. */
-.layout {
+   Картинка живёт на body — накрывает весь документ,
+   колонки и .layout прозрачны. */
+body {
   background: #79ADA0 url('https://lh3.googleusercontent.com/pw/AP1GczNmmWGw_g2AbjjM92Dn2uM6D3vmRZH5MBxWQ6zxI2J7DPpVKG2W_-oQ8jh8NJR3ri8XCZvBqCU8WgpQny4YboE0DBf3IMMXcBVNAd1fiDa8I-dYa-wMcaB9SVCHGF5Zt-0r3S6yo31RbsMPOcqHpi8k=w1396-h875-s-no-gm?authuser=0')
     center/cover no-repeat;
 }
+.layout,
 .sidebar-left,
 .content,
 .footer-bar {
